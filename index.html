@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clear, calm weather forecast for cities around the world.">
+  <title>Atmos — Weather, clearly presented</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="shell nav-wrap"><a class="brand" href="index.html" aria-label="Atmos home"><span class="brand-mark"><i
+            class="fa-solid fa-cloud-sun"></i></span><span><strong>atmos</strong><small>weather,
+            clearly</small></span></a><button class="menu-toggle" type="button" aria-label="Open navigation"
+        aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <nav class="site-nav" aria-label="Main navigation"><a class="active" href="index.html">Forecast</a><a
+          href="#news">News</a><a href="#cameras">Live cameras</a><a href="#photos">Photos</a><a
+          href="contact.html">Contact</a></nav>
+      <div class="nav-status"><span class="status-dot"></span>Live data</div>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="shell hero-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR DAILY OUTLOOK</div>
+        <h1>Weather that helps<br><em>you plan ahead.</em></h1>
+        <p>Accurate forecasts, beautifully simplified. Find a city to get started.</p>
+        <form class="search-form" id="weatherForm"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><input
+            type="search" id="search" autocomplete="off" placeholder="Search a city, country or postcode"
+            aria-label="Search for a city"><button class="button button-primary" id="searchBtn" type="submit">Search <i
+              class="fa-solid fa-arrow-right"></i></button></form>
+        <div class="search-hint"><i class="fa-solid fa-sparkles"></i> Try “Cairo”, “London” or “New York”</div>
+      </div>
+    </section>
+    <section class="forecast-section shell" aria-live="polite">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">CURRENT CONDITIONS</div>
+          <h2>Your forecast</h2>
+        </div><span class="updated-label" id="updatedLabel">Updating now</span>
+      </div>
+      <div class="forecast-grid" id="rowData">
+        <div class="loading-state"><span class="spinner"></span>
+          <p>Loading your forecast…</p>
+        </div>
+      </div>
+    </section>
+    <section class="explore-section shell" id="news">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">FROM THE ATMOS DESK</div>
+          <h2>Weather, beyond the forecast</h2>
+        </div><a class="text-link" href="#news">View all <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="news-grid">
+        <article class="news-card"><span class="news-category">Seasonal guide · 4 min read</span>
+          <h3>How to make the most of the last days of summer</h3>
+          <p>Simple ways to plan outdoor time around changing conditions.</p><a href="#news" class="text-link">Read
+            story <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="news-card"><span class="news-category">Climate notes · 6 min read</span>
+          <h3>Why the air feels different after a storm</h3>
+          <p>A clear look at pressure, humidity, and the calm that follows.</p><a href="#news" class="text-link">Read
+            story <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="news-card news-card-accent"><i class="fa-solid fa-wind news-feature-icon"></i><span
+            class="news-category">Atmos insight</span>
+          <h3>Small signals. Smarter plans.</h3>
+          <p>Follow the details that make a difference to your day.</p><a href="#photos" class="text-link">Explore more
+            <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+      </div>
+    </section>
+    <section class="media-section shell" id="cameras">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">SEE IT LIVE</div>
+          <h2>Live around the world</h2>
+        </div><a class="text-link" href="#cameras">All cameras <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="camera-grid">
+        <article class="camera-card camera-city">
+          <div><span class="live-badge"><span></span> Live now</span>
+            <h3>New York City</h3>
+            <p>Clear skies · 24°</p>
+          </div>
+        </article>
+        <article class="camera-card camera-coast">
+          <div><span class="live-badge"><span></span> Live now</span>
+            <h3>Pacific Coast</h3>
+            <p>Light breeze · 19°</p>
+          </div>
+        </article>
+        <article class="camera-card camera-mountain">
+          <div><span class="live-badge"><span></span> Live now</span>
+            <h3>Alpine Ridge</h3>
+            <p>Partly cloudy · 12°</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="media-section photos-section shell" id="photos">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">COMMUNITY GALLERY</div>
+          <h2>Weather in focus</h2>
+        </div><a class="text-link" href="#photos">See all photos <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="photo-grid">
+        <figure>
+
+          <figcaption><strong>Blue hour</strong><span>Reykjavík · @elin</span></figcaption>
+        </figure>
+        <figure>
+
+          <figcaption><strong>After the rain</strong><span>Lisbon · @marco</span></figcaption>
+        </figure>
+        <figure>
+          <figcaption><strong>Open skies</strong><span>Cairo · @nour</span></figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-top">
+      <div><a class="brand footer-brand" href="index.html"><span class="brand-mark"><i
+              class="fa-solid fa-cloud-sun"></i></span><span><strong>atmos</strong><small>weather,
+              clearly</small></span></a>
+        <p>Clear skies for better decisions.</p>
+      </div>
+      <form class="subscribe-form" id="subscribeForm"><label for="subscribeEmail">Get the forecast in your inbox</label>
+        <div><input id="subscribeEmail" type="email" placeholder="Your email address" required><button
+            class="button button-primary" type="submit">Subscribe</button></div><small id="subscribeMessage"></small>
+      </form>
+    </div>
+    <div class="shell footer-bottom"><span>© 2024 Atmos Weather. All rights reserved.</span>
+      <div class="social-links"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#"
+          aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a><a href="#" aria-label="Instagram"><i
+            class="fa-brands fa-instagram"></i></a></div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+
+</html>
